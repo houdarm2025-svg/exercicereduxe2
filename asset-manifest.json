@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/exercicereduxe2/static/css/main.494222d6.css",
+    "main.js": "/exercicereduxe2/static/js/main.2a287b20.js",
+    "index.html": "/exercicereduxe2/index.html",
+    "main.494222d6.css.map": "/exercicereduxe2/static/css/main.494222d6.css.map",
+    "main.2a287b20.js.map": "/exercicereduxe2/static/js/main.2a287b20.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.494222d6.css",
+    "static/js/main.2a287b20.js"
+  ]
+}
